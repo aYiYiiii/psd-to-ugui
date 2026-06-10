@@ -1,0 +1,23 @@
+{
+  "compatibility": {
+    "projectIndependent": true
+  },
+  "components": {
+    "agents": [],
+    "rules": [],
+    "skills": [
+      {
+        "id": "psd-to-ugui",
+        "path": "skills/psd-to-ugui"
+      }
+    ],
+    "views": []
+  },
+  "dependencies": {
+    "project": []
+  },
+  "id": "psd-to-ugui",
+  "name": "PSD To UGUI",
+  "schemaVersion": 1,
+  "version": "0.2.0"
+}

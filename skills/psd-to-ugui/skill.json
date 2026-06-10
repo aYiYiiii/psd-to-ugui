@@ -1,0 +1,30 @@
+{
+  "name": "PSD To UGUI",
+  "description": "Parse PSD files for Unity UI workflows, including layer inspection, PNG export, grouped export, and UGUI prefab conversion.",
+  "argument-hint": "<psd-file> [output-prefab-path]",
+  "disable-model-invocation": false,
+  "user-invocable": true,
+  "schema": "locus.skill.v1",
+  "id": "psd-to-ugui",
+  "version": "0.2.0",
+  "command": {
+    "enabled": true,
+    "trigger": "/psd-to-ugui",
+    "argument-hint": "<psd-file> [output-prefab-path]"
+  },
+  "capabilities": {
+    "unity": [],
+    "python": [
+      {
+        "name": "psd-layout-helper",
+        "path": "scripts/psd_layout.py",
+        "mode": "library",
+        "imports": [
+          "psd_tools",
+          "PIL"
+        ]
+      }
+    ],
+    "cli": []
+  }
+}
